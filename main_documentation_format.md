@@ -66,7 +66,7 @@ repo/
         └── 2026-12-01-db-outage.md
 ```
 
-## Templates for the two you asked about
+## Commonly Used Templates
 
 **Setup template**
 
